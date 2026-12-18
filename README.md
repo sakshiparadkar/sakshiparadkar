@@ -3,9 +3,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:0EA5E9&height=200&section=header&text=Sakshi%20Paradkar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Dashboards%20%E2%80%A2%20Data%20Storytelling%20%E2%80%A2%20Data%20Visualization%20%E2%80%A2%20Reporting&descAlignY=58&descSize=16" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=M.Sc.+Computer+Science+Student+%F0%9F%8E%93;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python;Predictive+Analytics+%E2%80%A2+Machine+Learning+%F0%9F%A4%96;Building+and+deploying+interactive+apps+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=M.Sc.+Computer+Science+Student+%F0%9F%8E%93;SQL+%E2%80%A2+Excel+%E2%80%A2+Power+BI+%E2%80%A2+Python;Predictive+Analytics+%E2%80%A2+Machine+Learning+%E2%80%A2+NLP+%F0%9F%A4%96;Data+Visualization+%E2%80%A2+Business+Intelligence;Building+and+deploying+interactive+apps+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
-
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sakshiparadkar&color=1E3A8A&style=for-the-badge&label=PROFILE+VIEWS)
