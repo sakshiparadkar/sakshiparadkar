@@ -130,23 +130,6 @@ M.Sc. Computer Science student with practical experience in **Data Analytics** a
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sakshiparadkar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakshiparadkar&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sakshiparadkar&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-
 ### 🤝 Let's Connect
 Always up for chatting about data, dashboards, or analyst opportunities!
 
